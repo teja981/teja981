@@ -25,11 +25,17 @@
 |---|---|---|
 | [Smart Attendance System](https://github.com/teja981/smart-attendance-system) | `Django` `OpenCV` `Dlib` | Automated attendance via face recognition |
 | [AI Fitness Tracker](https://github.com/teja981/AI-FITNESS-TRACKER) | `Pandas` `Scikit-learn` | ML-driven fitness insights |
-   PORTIFILO WEBSITE: [portifilo-two-zeta.vercel.app](https://portifilo-two-zeta.vercel.app/)
+| School Project ([Frontend](https://github.com/teja981/school-frontend) · [Backend](https://github.com/teja981/school-backend)) | `Tech 1` `Tech 2` | One-line description |
+| [Kani's Studio](https://github.com/teja981/Kani-s-frontend) | `Tech 1` `Tech 2` | One-line description |
+| [Royal Bites](https://github.com/teja981/Royal-Bites) | `Tech 1` `Tech 2` | One-line description |
+
+🌐 **Portfolio Website:** [portifilo-two-zeta.vercel.app](https://portifilo-two-zeta.vercel.app/)
 
 ### 💗 About Me
 >_ B.Tech in Computer Science & AI @ Amrita Vishwa Vidyapeetham (2023–2027)
+
 🤖 I build things where full-stack meets machine learning
+
 📈 Turning coursework and side projects into real, working systems
 
 </td>
