@@ -23,11 +23,11 @@
 
 | Project | Tech | Highlights |
 |---|---|---|
-| [Smart Attendance System](https://github.com/teja981/smart-attendance-system) | `Django` `OpenCV` `Dlib` | Automated attendance via face recognition |
-| [AI Fitness Tracker](https://github.com/teja981/AI-FITNESS-TRACKER) | `Pandas` `Scikit-learn` | ML-driven fitness insights |
-| School Project ([Frontend](https://github.com/teja981/school-frontend) · [Backend](https://github.com/teja981/school-backend)) | `Tech 1` `Tech 2` | One-line description |
-| [Kani's Studio](https://github.com/teja981/Kani-s-frontend) | `Tech 1` `Tech 2` | One-line description |
-| [Royal Bites](https://github.com/teja981/Royal-Bites) | `Tech 1` `Tech 2` | One-line description |
+| [Smart Attendance System](https://github.com/teja981/smart-attendance-system) | `Django` `OpenCV` `Dlib` | Automated attendance via face recognition, with student records, history and reports |
+| [AI Fitness Tracker](https://github.com/teja981/AI-FITNESS-TRACKER) | `Python` `Pandas` `Scikit-learn` | ML-driven fitness insights: workout tracking, goals and personalized recommendations |
+| Sri Sobha School Website ([Frontend](https://github.com/teja981/school-frontend) · [Backend](https://github.com/teja981/school-backend) · [Live](https://school-frontend-fjwu-dusky.vercel.app/)) | `React` `Node.js` `Express` `MongoDB` `Socket.io` | Full-stack school management: online admissions, admin panel, student portal, parent email alerts and live updates |
+| [Kani's Studio](https://github.com/teja981/Kani-s-frontend) ([Live](https://kanis-frontend.vercel.app/)) | `React` `Node.js` `MongoDB` `JWT` `Framer Motion` | Boutique e-commerce with cart, Razorpay UPI checkout, order emails and tracking, plus an admin panel |
+| [Royal Bites](https://github.com/teja981/Royal-Bites) ([Live](https://royal-bites-rlte.vercel.app)) | `HTML` `CSS` `JavaScript` `Three.js` | Restaurant website with interactive 3D table booking and an admin panel |
 
 🌐 **Portfolio Website:** [portifilo-two-zeta.vercel.app](https://portifilo-two-zeta.vercel.app/)
 
@@ -83,9 +83,9 @@
 
 ### 📬 Let's Connect
 
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:teja98111@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/teja981"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/pasupuleti-tejadeep-3483682b9"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 <br><br>
 
