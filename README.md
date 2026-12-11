@@ -28,6 +28,7 @@
 | Sri Sobha School Website ([Frontend](https://github.com/teja981/school-frontend) · [Backend](https://github.com/teja981/school-backend) · [Live](https://school-frontend-fjwu-dusky.vercel.app/)) | `React` `Node.js` `Express` `MongoDB` `Socket.io` | Full-stack school management: online admissions, admin panel, student portal, parent email alerts and live updates |
 | [Kani's Studio](https://github.com/teja981/Kani-s-frontend) ([Live](https://kanis-frontend.vercel.app/)) | `React` `Node.js` `MongoDB` `JWT` `Framer Motion` | Boutique e-commerce with cart, Razorpay UPI checkout, order emails and tracking, plus an admin panel |
 | [Royal Bites](https://github.com/teja981/Royal-Bites) ([Live](https://royal-bites-rlte.vercel.app)) | `HTML` `CSS` `JavaScript` `Three.js` | Restaurant website with interactive 3D table booking and an admin panel |
+| 🎬 Cine World ([Live](https://cine-world-site.vercel.app)) · *currently building* | `HTML` `CSS` `JavaScript` `Three.js` | Movie ticket booking site with now-showing, trailers, an interactive 3D seat view and a responsive mobile and desktop layout |
 
 🌐 **Portfolio Website:** [portifilo-two-zeta.vercel.app](https://portifilo-two-zeta.vercel.app/)
 
